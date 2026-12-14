@@ -1,7 +1,7 @@
 # utilitools
 
-A suite of zero-dependency, Python stdlib terminal utilities under `pymisctools/`,
-unified by the `pyinit` launcher.
+Terminal utilities under `pymisctools/`, written with nothing but the Python
+standard library, so there are no dependencies. The `pyinit` launcher ties them together.
 
 ## Tools (`pymisctools/`)
 
@@ -16,7 +16,7 @@ unified by the `pyinit` launcher.
 
 ## Quick start
 
-Run the launcher menu or invoke any tool directly with Python 3:
+Open the launcher menu, or start a tool through it, with Python 3:
 
 ```sh
 python3 pymisctools/pyinit/pyinit.py
@@ -24,7 +24,7 @@ python3 pymisctools/pyinit/pyinit.py --list
 python3 pymisctools/pyinit/pyinit.py PYCalc
 ```
 
-Or run individual tools standalone:
+Or run each tool on its own:
 
 ```sh
 python3 pymisctools/PYCalc/PYCalc.py -e "sin(30°) + 2^10"
